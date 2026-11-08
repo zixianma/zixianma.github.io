@@ -1,0 +1,50 @@
+name: Update impact badges
+
+# Weekly refresh of the GitHub-star and Hugging Face-download badges in index.html.
+# Commits only when a number changed; can also be run by hand from the Actions tab.
+on:
+  schedule:
+    - cron: "0 15 * * 1"   # Mondays 15:00 UTC (8am Pacific)
+  workflow_dispatch:
+
+permissions:
+  contents: write   # commit the updated index.html
+  pages: write      # ask GitHub Pages to rebuild after the commit
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch latest stars and downloads
+        id: update
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_impact.py || echo "partial=true" >> "$GITHUB_OUTPUT"
+
+      - name: Commit and push if anything changed
+        id: commit
+        run: |
+          if git diff --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "update GitHub stars and Hugging Face downloads"
+          git push
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Rebuild GitHub Pages
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
+
+      # Papers whose sources couldn't be fetched were left as-is; fail so GitHub emails a notice.
+      - name: Report papers that could not be updated
+        if: steps.update.outputs.partial == 'true'
+        run: |
+          echo "Some sources could not be fetched; see the 'Fetch latest stars and downloads' step."
+          exit 1
