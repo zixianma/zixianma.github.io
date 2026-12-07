@@ -17,7 +17,7 @@
 	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&display=swap">
 	<link rel='stylesheet' href='asset/css/bootstrap.css'>
 	<link rel='stylesheet' href='asset/css/all.css'>
-	<link rel='stylesheet' href='asset/css/style.css?v=2026-10-19'>
+	<link rel='stylesheet' href='asset/css/style.css?v=2026-12-06'>
 </head>
 
 <body class='bg-light'>
@@ -66,7 +66,7 @@
 					<span class="icon"><a class="text-dark" href="https://www.linkedin.com/in/zixian-ma/" title="LinkedIn"><i class="fab fa-linkedin mx-2"></i></a></span>
 					<span class="icon"><a class="text-dark" href="https://x.com/zixianma02" title="X"><svg class="x-logo mx-2" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></span>
 				</div>
-				<p class="research-goal">My goal is to build multimodal agents as new interfaces through which people act in digital and physical worlds.</p>
+				<p class="research-goal">My goal is to build <span class="hl">multimodal agents as new interfaces</span> through which people act in digital and physical worlds.</p>
 			</div>
 		</div>
 		<p>
@@ -102,6 +102,9 @@
 		<h3>Recent highlights</h3>
 		<ul class="news">
 			<li>
+				<b>[Dec, 2026] </b> We released <a class="accent" href="https://allenai.org/blog/molmoweb2">MolmoWeb 2</a>, our open visual web agents trained with RL on live websites! Also check out our new preprints <a class="accent" href="https://interactive-visual-gym.salesforceairesearch.com">Interactive Visual Gym</a> and <a class="accent" href="https://render-attribution.github.io">Who Drew That Pixel?</a>
+			</li>
+			<li>
 				<b>[Sep, 2026] </b> Our paper <a class="accent" href="https://vfig-proj.github.io/">VFig</a> has been accepted to NeurIPS 2026 (Datasets & Benchmarks Track). See you in Atlanta!
 			</li>
 			<li>
@@ -110,13 +113,13 @@
 			<li>
 				<b>[June, 2026] </b> <a class="accent" href="https://arxiv.org/abs/2601.10611">Molmo2</a> has been selected as a <b>Best Paper Award Candidate</b> at CVPR 2026! 🏆
 			</li>
-			<li>
-				<b>[April, 2026] </b> Our paper <a class="accent" href="https://arxiv.org/abs/2601.10611">Molmo2</a> has been accepted to CVPR 2026 and selected for Oral presentation!
-			</li>
 		</ul>
 		<details>
 			<summary>More news</summary>
 			<ul class="news">
+				<li>
+					<b>[April, 2026] </b> Our paper <a class="accent" href="https://arxiv.org/abs/2601.10611">Molmo2</a> has been accepted to CVPR 2026 and selected for Oral presentation!
+				</li>
 				<li>
 					<b>[March, 2026] </b> We released MolmoWeb and VFig! Learn more about the MolmoWeb release on <a href="https://x.com/zixianma02/status/2036467091864264999">[X]</a>.
 				</li>
@@ -182,8 +185,9 @@
 		<h3>Selected works</h3>
 		<p class="text-muted mb-0">* equal contribution &middot; † project lead &middot; <sup class="core">♥</sup> core contributor &middot; full list on <a href="https://scholar.google.com/citations?user=0E-IY2IAAAAJ&hl=en&oi=ao">Google Scholar</a></p>
 
-		<h4 class="thread">Open multimodal models</h4>
-		<p class="thread-desc">Models and data that let agents see, point, and track in images, videos, and figures.</p>
+		<h4 class="thread">Multimodal language models</h4>
+		<p class="thread-desc">Open models and data that see, point, and track in images, videos, and figures, and benchmarks that reveal what they can and can't do.</p>
+		<h5 class="subthread">Models &amp; data</h5>
 		<ul class="list-group list-group-flush">
 			<li class="list-group-item bg-light paper" id="molmo2">
 				<div class="paper-row">
@@ -220,7 +224,7 @@
 						<p class="paper-links"><a href="https://allenai.org/blog/molmopoint">[Blog]</a>
 							<a href="https://arxiv.org/abs/2603.28069">[PDF]</a>
 							<a href="https://github.com/allenai/molmo2">[Code]</a>
-							<span class="impact impact-hl" title="Hugging Face downloads (models + data)"><i class="fas fa-download"></i>58K+</span>
+							<span class="impact impact-hl" title="Hugging Face downloads (models + data)"><i class="fas fa-download"></i>59K+</span>
 						</p>
 					</div>
 				</div>
@@ -237,8 +241,24 @@
 						<p class="paper-links"><a href="https://vfig-proj.github.io/">[Website]</a>
 							<a href="https://arxiv.org/abs/2603.24575">[PDF]</a>
 							<a href="https://github.com/RAIVNLab/VFig">[Code]</a>
-							<span class="impact" title="Hugging Face downloads (models + data)"><i class="fas fa-download"></i>4.4K+</span>
+							<span class="impact" title="Hugging Face downloads (models + data)"><i class="fas fa-download"></i>4.6K+</span>
 						</p>
+					</div>
+				</div>
+			</li>
+			<li class="list-group-item bg-light paper" id="render-attribution">
+				<div class="paper-row">
+					<div class="paper-thumb">
+						<img class="img-fluid" src="asset/image/render_attribution.png" alt="Render attribution traces a wrong pixel back to the line of code that drew it">
+					</div>
+					<div class="paper-body">
+						<h5>Who Drew That Pixel? Fine-Grained Visual Attribution for Image-to-Code Generation and Editing</h5>
+						<p>Hexuan Wang, <b>Zixian Ma</b>, Ranjay Krishna, Jaemin Cho</p>
+						<p><b>Preprint 2026</b></p>
+						<p class="paper-links"><a href="https://render-attribution.github.io">[Website]</a>
+							<a href="https://arxiv.org/abs/2612.00307">[PDF]</a>
+							<a href="https://github.com/render-attribution/render-attribution">[Code]</a>
+							<a href="https://huggingface.co/render-attribution">[Models]</a></p>
 					</div>
 				</div>
 			</li>
@@ -261,69 +281,23 @@
 			</li>
 		</ul>
 
-		<h4 class="thread">Multimodal agents</h4>
-		<p class="thread-desc">Agents that plan, use tools, and act on the web.</p>
+		<h5 class="subthread">Evaluation</h5>
 		<ul class="list-group list-group-flush">
-			<li class="list-group-item bg-light paper" id="molmoweb">
+			<li class="list-group-item bg-light paper" id="interactive-visual-gym">
 				<div class="paper-row">
 					<div class="paper-thumb">
-						<img class="img-fluid" src="asset/image/molmoweb_banner.JPG" alt="MolmoWeb banner">
+						<img class="img-fluid" src="asset/image/interactive_visual_gym.png" alt="Interactive Visual Gym environments: cooking, household activities, phone settings">
 					</div>
 					<div class="paper-body">
-						<h5>MolmoWeb: Open Visual Web Agent and Open Data for the Open Web</h5>
-						<p>Tanmay Gupta*<sup class="core">♥</sup>, Piper Wolters*<sup class="core">♥</sup>, <b>Zixian Ma*</b><sup class="core">♥</sup>, Peter Sushko*<sup class="core">♥</sup>, Rock Yuren Pang<sup class="core">♥</sup>, Diego Llanes<sup class="core">♥</sup>, Yue Yang<sup class="core">♥</sup>, Taira Anderson, Boyuan Zheng, Zhongzheng Ren, Harsh Trivedi, Taylor Blanton, Caleb Ouellette, Winson Han, Ali Farhadi, Ranjay Krishna</p>
-						<p><b>ECCV 2026</b></p>
-						<p class="paper-links"><a href="https://allenai.org/blog/molmoweb">[Blog]</a>
-							<a href="https://allenai.org/papers/molmoweb">[Report]</a>
-							<a href="https://huggingface.co/collections/allenai/molmoweb">[Models]</a>
-							<a href="https://huggingface.co/collections/allenai/molmoweb-data">[Data]</a>
-							<a href="https://molmoweb.allen.ai/">[Demo]</a>
-							<span class="impact impact-hl" title="GitHub stars"><i class="fas fa-star"></i>590+</span><span class="impact impact-hl" title="Hugging Face downloads (models + data)"><i class="fas fa-download"></i>94K+</span>
-						</p>
-						<p class="press"><i class="far fa-newspaper"></i>News: <a href="https://venturebeat.com/data/ai2-releases-molmoweb-an-open-weight-visual-web-agent-with-30k-human-task">VentureBeat</a>, <a href="https://www.geekwire.com/2026/ai2-releases-open-source-web-agent-to-rival-closed-systems-from-openai-google-and-anthropic/">GeekWire</a>, <a href="https://the-decoder.com/ai2s-fully-open-web-agent-molmoweb-navigates-the-web-using-only-screenshots/">The Decoder</a>, <a href="https://thenewstack.io/ai2-launches-molmoweb-an-open-source-web-agent/">The New Stack</a>, <a href="https://aibusiness.com/generative-ai/ai2-s-computer-use-agent-can-execute-actions-online">AI Business</a>, <a href="https://thisweekinnlp.substack.com/p/this-week-in-nlp-384">This Week in NLP</a>, <a href="https://www.gigazine.net/gsc_news/en/20260325-molmoweb">GIGAZINE</a> &middot; Ai2: <a href="https://x.com/allen_ai/status/2057489294630007211">X</a>, <a href="https://allenai.org/newsletters/2026-04-newsletter">newsletter</a></p>
+						<h5>Interactive Visual Gym: Evaluating Visual Interaction Models with Simulated Users in Interactive Worlds</h5>
+						<p>Chenhao Zheng, <b>Zixian Ma</b>, Kai Li, Kanchana Ranasinghe, Jieyu Zhang, Artemis Panagopoulou, Weikai Huang, Jianxu Shangguan, Yuanyuan Tan, Silvio Savarese, Juan Carlos Niebles, Ranjay Krishna, Ran Xu, Honglu Zhou</p>
+						<p><b>Preprint 2026</b></p>
+						<p class="paper-links"><a href="https://interactive-visual-gym.salesforceairesearch.com">[Website]</a>
+							<a href="https://arxiv.org/abs/2611.08286">[PDF]</a>
+							<a href="https://github.com/SalesforceAIResearch/Interactive-Visual-Gym">[Code]</a></p>
 					</div>
 				</div>
 			</li>
-			<li class="list-group-item bg-light paper" id="latte">
-				<div class="paper-row">
-					<div class="paper-thumb">
-						<img class="img-fluid" src="asset/image/latte_teaser.png" alt="LATTE teaser figure">
-					</div>
-					<div class="paper-body">
-						<h5>LATTE: Learning to Think with Vision Specialists</h5>
-						<p><b>Zixian Ma</b>, Jianguo Zhang, Zhiwei Liu, Jieyu Zhang, Juntao Tan, Manli Shu, Juan Carlos Niebles, Shelby Heinecke, Huan Wang, Caiming Xiong, Ranjay Krishna, Silvio Savarese</p>
-						<p><span class="honor">Oral</span><a class="honor" href="https://x.com/sfresearch/status/2006457355035082997"><i class="fas fa-book-reader"></i>#1 Most-Read Salesforce Research Paper of 2025</a><b>EMNLP 2025</b> | SynData4CV workshop @ CVPR 2025</p>
-						<p class="paper-links"><a href="https://latte-web.github.io/">[Website]</a>
-							<a href="https://arxiv.org/pdf/2412.05479">[PDF]</a>
-							<a href="https://github.com/SalesforceAIResearch/LATTE">[Code]</a>
-							<span class="impact" title="GitHub stars"><i class="fas fa-star"></i>70</span><span class="impact" title="Hugging Face downloads (models + data)"><i class="fas fa-download"></i>1.1K+</span>
-						</p>
-						<p class="press"><i class="far fa-newspaper"></i>News: <a href="https://telecomtalk.info/salesforce-new-family-of-multimodal-action-models/988120/">TelecomTalk</a>, <a href="https://getcoai.com/news/salesforces-taco-is-a-new-family-of-multimodal-ai-models">CO/AI</a> &middot; Salesforce AI Research: <a href="https://www.salesforce.com/blog/taco-multimodal-action-models/">blog</a>, <a href="https://www.salesforce.com/news/stories/ai-research-agentic-advancements/">story</a></p>
-					</div>
-				</div>
-			</li>
-			<li class="list-group-item bg-light paper" id="mnms">
-				<div class="paper-row">
-					<div class="paper-thumb">
-						<img class="img-fluid" src="asset/image/mnms_examples.png" alt="m&m's examples">
-					</div>
-					<div class="paper-body">
-						<h5>m&m's: A Benchmark to Evaluate Tool-Use for <i>m</i>ulti-step <i>m</i>ulti-modal Tasks</h5>
-						<p><b>Zixian Ma</b>, Weikai Huang, Jieyu Zhang, Tanmay Gupta, Ranjay Krishna</p>
-						<p><b>ECCV 2024</b> | SynData4CV workshop @ CVPR 2024</p>
-						<p class="paper-links"><a href="https://mnms-project.github.io/">[Website]</a>
-							<a href="https://arxiv.org/pdf/2403.11085.pdf">[PDF]</a>
-							<a href="https://github.com/RAIVNLab/mnms">[Code]</a>
-							<span class="impact" title="Hugging Face downloads (models + data)"><i class="fas fa-download"></i>6.7K+</span>
-						</p>
-					</div>
-				</div>
-			</li>
-		</ul>
-
-		<h4 class="thread">Evaluating multimodal models</h4>
-		<p class="thread-desc">Benchmarks that reveal what multimodal models can and can't do.</p>
-		<ul class="list-group list-group-flush">
 			<li class="list-group-item bg-light paper" id="task-me-anything">
 				<div class="paper-row">
 					<div class="paper-thumb">
@@ -383,6 +357,87 @@
 					</div>
 				</div>
 			</li> -->
+		</ul>
+
+		<h4 class="thread">Multimodal agents</h4>
+		<p class="thread-desc">Agents that plan, use tools, and act on the web.</p>
+		<ul class="list-group list-group-flush">
+			<li class="list-group-item bg-light paper" id="molmoweb2">
+				<div class="paper-row">
+					<div class="paper-thumb">
+						<img class="img-fluid" src="asset/image/molmoweb2.png" alt="MolmoWeb 2 banner">
+					</div>
+					<div class="paper-body">
+						<h5>MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning</h5>
+						<p>Peter Sushko, Guang Yang, Mingqian Zheng, Shakti Senthil, <b>Zixian Ma</b>, Harsh Trivedi, Taylor Blanton, Taira Anderson, Ranjay Krishna, Noah A. Smith, Ashish Sabharwal, Pradeep Dasigi</p>
+						<p><b>Preprint 2026</b></p>
+						<p class="paper-links"><a href="https://allenai.org/blog/molmoweb2">[Blog]</a>
+							<a href="https://allenai.org/papers/molmoweb2">[Report]</a>
+							<a href="https://github.com/allenai/molmoweb">[Code]</a>
+							<a href="https://huggingface.co/collections/allenai/molmoweb2">[Models]</a>
+							<a href="https://huggingface.co/collections/allenai/molmoweb2-data">[Data]</a>
+							<a href="https://molmoweb.allen.ai/">[Demo]</a>
+							<span class="impact" title="Hugging Face downloads (models + data)"><i class="fas fa-download"></i>6.7K+</span>
+						</p>
+						<p class="press"><i class="far fa-newspaper"></i>News: <a href="https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/">MarkTechPost</a>, <a href="https://alphasignal.ai/news/ai2-s-molmoweb-2-beats-claude-opus-browsing-live-websites-at-75-3">AlphaSignal</a>, <a href="https://startupfortune.com/ai2-releases-molmoweb-2-open-web-agents-that-beat-claude-opus-46-on-one-test/">Startup Fortune</a></p>
+					</div>
+				</div>
+			</li>
+			<li class="list-group-item bg-light paper" id="molmoweb">
+				<div class="paper-row">
+					<div class="paper-thumb">
+						<img class="img-fluid" src="asset/image/molmoweb_banner.JPG" alt="MolmoWeb banner">
+					</div>
+					<div class="paper-body">
+						<h5>MolmoWeb: Open Visual Web Agent and Open Data for the Open Web</h5>
+						<p>Tanmay Gupta*<sup class="core">♥</sup>, Piper Wolters*<sup class="core">♥</sup>, <b>Zixian Ma*</b><sup class="core">♥</sup>, Peter Sushko*<sup class="core">♥</sup>, Rock Yuren Pang<sup class="core">♥</sup>, Diego Llanes<sup class="core">♥</sup>, Yue Yang<sup class="core">♥</sup>, Taira Anderson, Boyuan Zheng, Zhongzheng Ren, Harsh Trivedi, Taylor Blanton, Caleb Ouellette, Winson Han, Ali Farhadi, Ranjay Krishna</p>
+						<p><b>ECCV 2026</b></p>
+						<p class="paper-links"><a href="https://allenai.org/blog/molmoweb">[Blog]</a>
+							<a href="https://allenai.org/papers/molmoweb">[Report]</a>
+							<a href="https://huggingface.co/collections/allenai/molmoweb">[Models]</a>
+							<a href="https://huggingface.co/collections/allenai/molmoweb-data">[Data]</a>
+							<a href="https://molmoweb.allen.ai/">[Demo]</a>
+							<span class="impact impact-hl" title="GitHub stars"><i class="fas fa-star"></i>660+</span><span class="impact impact-hl" title="Hugging Face downloads (models + data)"><i class="fas fa-download"></i>96K+</span>
+						</p>
+						<p class="press"><i class="far fa-newspaper"></i>News: <a href="https://venturebeat.com/data/ai2-releases-molmoweb-an-open-weight-visual-web-agent-with-30k-human-task">VentureBeat</a>, <a href="https://www.geekwire.com/2026/ai2-releases-open-source-web-agent-to-rival-closed-systems-from-openai-google-and-anthropic/">GeekWire</a>, <a href="https://the-decoder.com/ai2s-fully-open-web-agent-molmoweb-navigates-the-web-using-only-screenshots/">The Decoder</a>, <a href="https://thenewstack.io/ai2-launches-molmoweb-an-open-source-web-agent/">The New Stack</a>, <a href="https://aibusiness.com/generative-ai/ai2-s-computer-use-agent-can-execute-actions-online">AI Business</a>, <a href="https://thisweekinnlp.substack.com/p/this-week-in-nlp-384">This Week in NLP</a>, <a href="https://www.gigazine.net/gsc_news/en/20260325-molmoweb">GIGAZINE</a> &middot; Ai2: <a href="https://x.com/allen_ai/status/2057489294630007211">X</a>, <a href="https://allenai.org/newsletters/2026-04-newsletter">newsletter</a></p>
+					</div>
+				</div>
+			</li>
+			<li class="list-group-item bg-light paper" id="latte">
+				<div class="paper-row">
+					<div class="paper-thumb">
+						<img class="img-fluid" src="asset/image/latte_teaser.png" alt="LATTE teaser figure">
+					</div>
+					<div class="paper-body">
+						<h5>LATTE: Learning to Think with Vision Specialists</h5>
+						<p><b>Zixian Ma</b>, Jianguo Zhang, Zhiwei Liu, Jieyu Zhang, Juntao Tan, Manli Shu, Juan Carlos Niebles, Shelby Heinecke, Huan Wang, Caiming Xiong, Ranjay Krishna, Silvio Savarese</p>
+						<p><span class="honor">Oral</span><a class="honor" href="https://x.com/sfresearch/status/2006457355035082997"><i class="fas fa-book-reader"></i>#1 Most-Read Salesforce Research Paper of 2025</a><b>EMNLP 2025</b> | SynData4CV workshop @ CVPR 2025</p>
+						<p class="paper-links"><a href="https://latte-web.github.io/">[Website]</a>
+							<a href="https://arxiv.org/pdf/2412.05479">[PDF]</a>
+							<a href="https://github.com/SalesforceAIResearch/LATTE">[Code]</a>
+							<span class="impact" title="GitHub stars"><i class="fas fa-star"></i>70</span><span class="impact" title="Hugging Face downloads (models + data)"><i class="fas fa-download"></i>1.2K+</span>
+						</p>
+						<p class="press"><i class="far fa-newspaper"></i>News: <a href="https://telecomtalk.info/salesforce-new-family-of-multimodal-action-models/988120/">TelecomTalk</a>, <a href="https://getcoai.com/news/salesforces-taco-is-a-new-family-of-multimodal-ai-models">CO/AI</a> &middot; Salesforce AI Research: <a href="https://www.salesforce.com/blog/taco-multimodal-action-models/">blog</a>, <a href="https://www.salesforce.com/news/stories/ai-research-agentic-advancements/">story</a></p>
+					</div>
+				</div>
+			</li>
+			<li class="list-group-item bg-light paper" id="mnms">
+				<div class="paper-row">
+					<div class="paper-thumb">
+						<img class="img-fluid" src="asset/image/mnms_examples.png" alt="m&m's examples">
+					</div>
+					<div class="paper-body">
+						<h5>m&m's: A Benchmark to Evaluate Tool-Use for <i>m</i>ulti-step <i>m</i>ulti-modal Tasks</h5>
+						<p><b>Zixian Ma</b>, Weikai Huang, Jieyu Zhang, Tanmay Gupta, Ranjay Krishna</p>
+						<p><b>ECCV 2024</b> | SynData4CV workshop @ CVPR 2024</p>
+						<p class="paper-links"><a href="https://mnms-project.github.io/">[Website]</a>
+							<a href="https://arxiv.org/pdf/2403.11085.pdf">[PDF]</a>
+							<a href="https://github.com/RAIVNLab/mnms">[Code]</a>
+							<span class="impact" title="Hugging Face downloads (models + data)"><i class="fas fa-download"></i>6.8K+</span>
+						</p>
+					</div>
+				</div>
+			</li>
 		</ul>
 
 		<h4 class="thread">Human-AI interaction</h4>

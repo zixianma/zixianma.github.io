@@ -6,7 +6,8 @@ downloads of its Hugging Face models + datasets, then rewrites the badges at
 the end of that paper's link row (<p class="paper-links">).
 
 Rules (same as the hand-made badges):
-  - a star badge is shown only when the paper's repos have >= STAR_MIN stars
+  - a star badge is shown only when the paper's repos have >= STAR_MIN stars,
+    and a download badge only when there are >= DOWNLOAD_MIN downloads
   - numbers are rounded down: 746 -> "740+", 84,186 -> "84K+", 4.71M -> "4.7M+"
   - papers in HIGHLIGHT get the bold "impact-hl" style
 
@@ -25,6 +26,7 @@ from pathlib import Path
 
 INDEX = Path(__file__).resolve().parent.parent / "index.html"
 STAR_MIN = 50
+DOWNLOAD_MIN = 1000
 USER_AGENT = "zixianma.github.io-impact-updater"
 
 # Paper id (the <li id="..."> in index.html) -> sources.
@@ -69,6 +71,20 @@ PAPERS = {
                         "allenai/MolmoWeb-SyntheticSkills", "allenai/MolmoWeb-HumanTrajs",
                         "allenai/MolmoWeb-SyntheticTrajs", "allenai/MolmoWeb-SyntheticQA"],
     },
+    "molmoweb2": {
+        # code lives in the MolmoWeb repo, so no star badge of its own
+        "hf_models": [f"allenai/molmoweb2_{size}{stage}" for size in ("27B", "9B", "4B")
+                      for stage in ("", "_stage2", "_stage1")],
+        "hf_datasets": ["allenai/MolmoWebMix2", "allenai/molmoweb2-rl-tasks",
+                        "allenai/MolmoWebMix2-Grounding", "allenai/MolmoWebMix2-VQA"],
+    },
+    "render-attribution": {
+        "github": ["render-attribution/render-attribution"],
+        "hf_models": ["render-attribution/Qwen3-VL-4B-SFT-HTML", "render-attribution/RA-GRPO-SVG-4B",
+                      "render-attribution/RA-GRPO-SVG-Code-4B", "render-attribution/RA-GRPO-TikZ-4B",
+                      "render-attribution/RA-GRPO-HTML-4B"],
+    },
+    "interactive-visual-gym": {"github": ["SalesforceAIResearch/Interactive-Visual-Gym"]},
     "latte": {
         "github": ["SalesforceAIResearch/LATTE"],
         "hf_models": ["Salesforce/llama3-clip-pretrained-mantis-taco-8b",
@@ -138,7 +154,7 @@ def badges_html(pid, stars, downloads):
     if stars is not None and stars >= STAR_MIN:
         cls = "impact impact-hl" if (pid, "stars") in HIGHLIGHT else "impact"
         out.append(f'<span class="{cls}" title="GitHub stars"><i class="fas fa-star"></i>{fmt(stars)}</span>')
-    if downloads:
+    if downloads >= DOWNLOAD_MIN:
         cls = "impact impact-hl" if (pid, "downloads") in HIGHLIGHT else "impact"
         out.append(f'<span class="{cls}" title="Hugging Face downloads (models + data)">'
                    f'<i class="fas fa-download"></i>{fmt(downloads)}</span>')

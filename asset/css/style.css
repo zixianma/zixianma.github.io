@@ -210,8 +210,6 @@ section h3 {
 /* ---------- Intro ---------- */
 .research-goal {
 	font-weight: 500;
-	border-left: 3px solid var(--uw-purple);
-	padding-left: 12px;
 	margin: 8px 0 16px 0;
 }
 
@@ -510,17 +508,28 @@ body {
 	}
 }
 
-/* Research-area headings: semibold with the same purple bar as the goal statement */
+/* Research-area headings: semibold purple text followed by a thin rule to the right edge */
 h4.thread {
 	font-weight: 600;
 	color: var(--uw-purple);
-	border-left: 3px solid var(--uw-purple);
-	padding-left: 10px;
 	margin-top: 2.25rem;
+	display: flex;
+	align-items: center;
+	gap: 14px;
 }
 
-.thread-desc {
-	padding-left: 13px;
+h4.thread::after {
+	content: "";
+	flex: 1;
+	height: 1px;
+	background-color: rgba(108, 79, 173, 0.25);
+}
+
+/* Highlighter stroke behind a key phrase (goal statement) */
+.hl {
+	background-image: linear-gradient(transparent 45%, rgba(108, 79, 173, 0.28) 45%, rgba(108, 79, 173, 0.28) 95%, transparent 95%);
+	-webkit-box-decoration-break: clone;
+	box-decoration-break: clone;
 }
 
 /* Collaboration / prospective-student note under the bio */
@@ -537,4 +546,19 @@ h4.thread {
 
 .note p:last-child {
 	margin-bottom: 0;
+}
+
+/* Subsections inside a research area (e.g. "Models & data", "Evaluation") */
+h5.subthread {
+	font-size: var(--fs-base);
+	font-weight: 600;
+	color: var(--text-muted);
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	margin: 1.25rem 0 0.25rem 0;
+}
+
+/* Service & mentoring: link-heavy lists already carry underlines, so no rule after the headings */
+#service h4.thread::after {
+	display: none;
 }
