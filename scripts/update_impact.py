@@ -71,6 +71,15 @@ PAPERS = {
                         "allenai/MolmoWeb-SyntheticSkills", "allenai/MolmoWeb-HumanTrajs",
                         "allenai/MolmoWeb-SyntheticTrajs", "allenai/MolmoWeb-SyntheticQA"],
     },
+    "action-decision-models": {
+        "github": ["RAIVNLab/action-decision-models"],
+        "hf_models": ["zixianma/ADM-Decoder-4B", "zixianma/ADM-Head-4M", "zixianma/Web-4B-ADM-RL",
+                      "davidan03/Web-4B-ADM-RPO", "DanielYanCua/OSWorld-9B-SFT",
+                      "QijiaHe/ADM-Decoder-4B-ALFWorld", "QijiaHe/ADM-Decoder-4B-WebShop"],
+        "hf_datasets": ["zixianma/ADM-Web-Data", "davidan03/ADM-Web-Preference-Data",
+                        "DanielYanCua/ADM-OSWorld-Data", "QijiaHe/ADM-ALFWorld-Data",
+                        "QijiaHe/ADM-WebShop-Data"],
+    },
     "molmoweb2": {
         # code lives in the MolmoWeb repo, so no star badge of its own
         "hf_models": [f"allenai/molmoweb2_{size}{stage}" for size in ("27B", "9B", "4B")
@@ -97,7 +106,8 @@ PAPERS = {
     },
     "task-me-anything": {
         "github": ["JieyuZ2/TaskMeAnything"],
-        "hf_datasets": ["jieyuz2/TaskMeAnything-v1-source", "weikaih/TaskMeAnything-v1-videoqa-random",
+        # jieyuz2/TaskMeAnything-v1-source left out: its count is dominated by automated re-downloads
+        "hf_datasets": ["weikaih/TaskMeAnything-v1-videoqa-random",
                         "weikaih/TaskMeAnything-v1-imageqa-random", "weikaih/TaskMeAnything-v1-imageqa-2024",
                         "weikaih/TaskMeAnything-v1-videoqa-2024"],
     },
