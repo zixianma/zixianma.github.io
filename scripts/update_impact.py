@@ -99,6 +99,8 @@ PAPERS = {
         "hf_models": ["Salesforce/llama3-clip-pretrained-mantis-taco-8b",
                       "Salesforce/llama3-siglip-mantis-taco-8b",
                       "Salesforce/qwen2-siglip-llava-ov-taco-7b"],
+        "hf_datasets": ["Salesforce/cota-llava", "Salesforce/cota-mantis",
+                        "Salesforce/program-cota-llava", "Salesforce/program-cota-mantis"],
     },
     "mnms": {
         "github": ["RAIVNLab/mnms"],
@@ -123,6 +125,7 @@ HIGHLIGHT = {
     ("molmoweb", "stars"), ("molmoweb", "downloads"),
     ("molmopoint", "downloads"),
     ("task-me-anything", "downloads"),
+    ("latte", "downloads"),
 }
 
 
