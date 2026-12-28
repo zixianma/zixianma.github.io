@@ -93,7 +93,8 @@ PAPERS = {
                       "render-attribution/RA-GRPO-SVG-Code-4B", "render-attribution/RA-GRPO-TikZ-4B",
                       "render-attribution/RA-GRPO-HTML-4B"],
     },
-    "interactive-visual-gym": {"github": ["SalesforceAIResearch/Interactive-Visual-Gym"]},
+    "interactive-visual-gym": {"github": ["SalesforceAIResearch/Interactive-Visual-Gym"],
+                               "hf_datasets": ["michaelzch001/IVG-Bench"]},
     "latte": {
         "github": ["SalesforceAIResearch/LATTE"],
         "hf_models": ["Salesforce/llama3-clip-pretrained-mantis-taco-8b",
