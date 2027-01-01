@@ -150,18 +150,24 @@ def hf_downloads(kind, repo_id):
 
 
 def fmt(n):
-    """Round down so the badge never overstates: 98, 740+, 3.7K+, 84K+, 4.7M+."""
+    """Round down so the badge never overstates: 98, 100, 740+, 3.7K+, 84K+, 4.7M+.
+    The "+" appears only when rounding actually dropped something."""
     def trim(x):
         return f"{x:.1f}".rstrip("0").rstrip(".")
     if n < 100:
         return str(n)
     if n < 1_000:
-        return f"{n // 10 * 10}+"
-    if n < 10_000:
-        return f"{trim(math.floor(n / 100) / 10)}K+"
-    if n < 1_000_000:
-        return f"{n // 1000}K+"
-    return f"{trim(math.floor(n / 100_000) / 10)}M+"
+        shown, label = n // 10 * 10, str(n // 10 * 10)
+    elif n < 10_000:
+        shown = n // 100 * 100
+        label = f"{trim(shown / 1000)}K"
+    elif n < 1_000_000:
+        shown = n // 1000 * 1000
+        label = f"{shown // 1000}K"
+    else:
+        shown = n // 100_000 * 100_000
+        label = f"{trim(shown / 1_000_000)}M"
+    return label if shown == n else label + "+"
 
 
 def badges_html(pid, stars, downloads):
