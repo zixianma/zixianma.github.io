@@ -54,7 +54,7 @@ PAPERS = {
     },
     "vfig": {
         "github": ["RAIVNLab/VFig"],
-        "hf_models": ["XunmeiLiu/VFIG-4B"],
+        "hf_models": ["XunmeiLiu/VFIG-4B", "XunmeiLiu/VFIG-8B", "QijiaHe/VFIG-4B-SFT", "QijiaHe/VFIG-8B-SFT"],
         "hf_datasets": ["QijiaHe/VFIG-Data", "QijiaHe/VFIG-Bench"],
     },
     "svg": {
@@ -75,14 +75,15 @@ PAPERS = {
         "github": ["RAIVNLab/action-decision-models"],
         "hf_models": ["zixianma/ADM-Decoder-4B", "zixianma/ADM-Head-4M", "zixianma/Web-4B-ADM-RL",
                       "davidan03/Web-4B-ADM-RPO", "DanielYanCua/OSWorld-9B-SFT",
-                      "QijiaHe/ADM-Decoder-4B-ALFWorld", "QijiaHe/ADM-Decoder-4B-WebShop"],
+                      "QijiaHe/ADM-Decoder-4B-ALFWorld", "QijiaHe/ADM-Decoder-4B-WebShop",
+                      "DanielYanCua/OSWorld-9B-ADM"],
         "hf_datasets": ["zixianma/ADM-Web-Data", "davidan03/ADM-Web-Preference-Data",
                         "DanielYanCua/ADM-OSWorld-Data", "QijiaHe/ADM-ALFWorld-Data",
                         "QijiaHe/ADM-WebShop-Data"],
     },
     "molmoweb2": {
         # code lives in the MolmoWeb repo, so no star badge of its own
-        "hf_models": [f"allenai/molmoweb2_{size}{stage}" for size in ("27B", "9B", "4B")
+        "hf_models": [f"allenai/molmoweb2_{size}{stage}" for size in ("27B", "9B", "4B", "2B")
                       for stage in ("", "_stage2", "_stage1")],
         "hf_datasets": ["allenai/MolmoWebMix2", "allenai/molmoweb2-rl-tasks",
                         "allenai/MolmoWebMix2-Grounding", "allenai/MolmoWebMix2-VQA"],
